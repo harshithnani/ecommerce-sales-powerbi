@@ -21,16 +21,14 @@ An interactive Power BI dashboard that analyses e-commerce orders to track reven
 - Custom header, icons and colour theme
 
 ## Key insights
-<!-- Replace with your real findings, for example: -->
-- [Insight 1: e.g. Category X contributes N% of revenue]
-- [Insight 2: e.g. sales peak in month Y]
-- [Recommendation: e.g. focus marketing on the top city / category]
+- [Insight 1: Electronics contributes 79% of revenue]
+- [Insight 2: sales peak in Istanbul location]
+- [Recommendation: focus marketing on the top Sports, home garden at Izmir location]
 
 ## Data quality findings
 <!-- Keep this section if it applies to your dataset: it shows analyst thinking. -->
 - **Returning-customer flag does not match the order data.** No `Customer_ID` appears in more than one `Order_ID`, so a repeat-customer query returns 0, yet `Is_Returning_Customer` is TRUE for many rows. The flag cannot be verified from the order history.
 - **Totals do not equal Unit_Price x Quantity.** `Total_Amount` differs from `Unit_Price * Quantity` because of discounts (`Discount_Amount`), so revenue was calculated from [Total_Amount / the reconciled value] and the difference is explained in the report.
-- [Add any other issues: duplicates, missing values, date ranges]
 
 ## Tools used
 Power BI Desktop, DAX, Power Query [, MySQL for the SQL analysis]
@@ -61,4 +59,4 @@ SQL analysis of the same data (JOINs, CTEs, window functions): [link to your MyS
 2. Open the `.pbix` file. If asked, point the data source to the file in `data/`.
 
 ## Author
-[Your name] · [LinkedIn link]
+[Harshith P] 
